@@ -1,0 +1,9 @@
+policy,vehicle,dr,wind,fail,flights,rate,crashed,tower,overload,lost
+policies/starship_sync_1b.bin,booster,1.00,-1,0,2000,0.9655,20,46,0,3
+autopilot,booster,1.00,-1,0,2000,0.8250,158,46,0,146
+policies/starship_sync_1b.bin,booster,1.00,-1,1,584,0.0616,232,294,0,22
+autopilot,booster,1.00,-1,1,819,0.7131,74,43,0,118
+policies/starship_sync_1b.bin,ship,1.00,-1,0,2000,0.9355,53,56,1,19
+autopilot,ship,1.00,-1,0,2000,0.6805,78,218,0,343
+policies/starship_sync_1b.bin,ship,1.00,-1,1,1066,0.0844,463,477,9,27
+autopilot,ship,1.00,-1,1,925,0.4973,41,164,0,260

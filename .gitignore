@@ -1,0 +1,12 @@
+# Built locally by build.sh
+build/
+# Downloaded by setup.sh
+third_party/
+# Full-length recordings are too large for git; small previews live in docs/img
+*.mp4
+*.mov
+*.wav
+media/
+.env*
+__pycache__/
+.vscode/

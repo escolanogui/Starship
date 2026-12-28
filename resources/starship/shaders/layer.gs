@@ -1,0 +1,3 @@
+layout(triangles) in; layout(triangle_strip, max_vertices = 3) out;
+flat in int vLayer[]; flat out int layer;
+void main() { for (int i = 0; i < 3; i++) { gl_Layer = vLayer[0]; layer = vLayer[0]; gl_Position = gl_in[i].gl_Position; EmitVertex(); } EndPrimitive(); }

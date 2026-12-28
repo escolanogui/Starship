@@ -1,0 +1,15 @@
+policy,vehicle,dr,wind,fail,flights,rate,crashed,tower,overload,lost
+policies/starship_sync_1b.bin,booster,1.00,0,0,1000,0.9980,0,0,0,2
+policies/starship_sync_1b.bin,booster,1.00,5,0,1000,1.0000,0,0,0,0
+policies/starship_sync_1b.bin,booster,1.00,10,0,1000,1.0000,0,0,0,0
+policies/starship_sync_1b.bin,booster,1.00,15,0,1000,0.9890,1,1,0,9
+policies/starship_sync_1b.bin,booster,1.00,20,0,1000,0.8180,30,43,0,109
+policies/starship_sync_1b.bin,booster,1.00,25,0,1000,0.2620,69,172,0,497
+policies/starship_sync_1b.bin,booster,1.00,30,0,1000,0.0750,61,290,0,574
+policies/starship_sync_1b.bin,ship,1.00,0,0,1000,0.9920,8,0,0,0
+policies/starship_sync_1b.bin,ship,1.00,5,0,1000,0.9880,6,2,0,4
+policies/starship_sync_1b.bin,ship,1.00,10,0,1000,0.9760,8,6,0,10
+policies/starship_sync_1b.bin,ship,1.00,15,0,1000,0.8750,24,9,0,92
+policies/starship_sync_1b.bin,ship,1.00,20,0,1000,0.4400,203,38,0,319
+policies/starship_sync_1b.bin,ship,1.00,25,0,1000,0.0850,139,224,0,552
+policies/starship_sync_1b.bin,ship,1.00,30,0,1000,0.0000,334,219,0,447
