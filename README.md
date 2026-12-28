@@ -4,7 +4,7 @@ A reinforcement learning environment, written in C, in which a neural network la
 Starship upper stage in the arms of the launch tower. It includes the flight simulation, a real-time renderer,
 trained policies and the tools used to measure them.
 
-![Simulated booster catch flown by the trained policy](docs/img/hero.webp)
+https://github.com/user-attachments/assets/ac6ecbba-164f-46ad-9be8-d8722c9a05f2
 
 ## Results
 
