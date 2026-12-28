@@ -6,8 +6,6 @@ trained policies and the tools used to measure them.
 
 ![Simulated booster catch flown by the trained policy](docs/img/hero.webp)
 
-*Simulation. Unofficial project, not affiliated with or endorsed by SpaceX.*
-
 ## Results
 
 Catch rate with wind, sensor noise, control delay and errors in mass and thrust, compared with a scripted autopilot:
